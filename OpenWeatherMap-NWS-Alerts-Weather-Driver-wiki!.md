@@ -106,7 +106,7 @@ from Sunrise until Sunset 10,000
 from Sunset to Twilight ends: 50
 between Twilight ends and Twilight begins: 5 There is an option for 'lux smoothing/jitter control.' This basically rounds the lux calculation to reduce the variability (code/recommendation from @nh.schottfam) . This is optional and must be selected to enable it. The lux smoothing/jitter control works as follows: If lux estimation is greater than 1,100 --> round to the nearest '800' else If lux estimation is greater than 400 --> round to the nearest '400' else set lux = 5
 
-**# ## Attributions: **
+**# Attributions: **
 
 Many people contributed to the creation of this driver. Significant contributors include:
 
