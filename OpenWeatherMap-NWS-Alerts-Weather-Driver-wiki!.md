@@ -2,7 +2,7 @@
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/openweathermap-nws-alerts-weather-driver/38249)
 
-This driver is a morph of the DarkSky.net Weather Driver to use OpenWeatherMap.org and the National Weather Service (only for weather alerts).
+This driver is a morph of the [DarkSky.net Weather Driver](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver) to use [OpenWeatherMap.org](https://OpenWeatherMap.org) and the [National Weather Service](https://weather.gov) (only for weather alerts).
 
 This inital alpha release just attempts to recreate the same data as the previous driver it was created from. There are differences. Some of those are listed here:
 
