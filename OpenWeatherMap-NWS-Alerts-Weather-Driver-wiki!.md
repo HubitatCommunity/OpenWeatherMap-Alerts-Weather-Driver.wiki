@@ -19,7 +19,7 @@ Please report any bugs/issue in the [Hubitat Community Discussion](https://commu
 
 **# Some Notes: **
 
-Latitude and Longitude are pulled from the Hub by default. Make sure your Latitude and Longitude are set properly in your Hub settings. Optionally, you may override the hub's coordnates and input an alternative latitude and longitude. The coordinates are used both for the Sunrise/Sunset times and the DarkSky forecast location.
+Latitude and Longitude are pulled from the Hub by default. Make sure your Latitude and Longitude are set properly in your Hub settings. Optionally, you may override the hub's coordnates and input an alternative latitude and longitude. The coordinates are used both for the Sunrise/Sunset times and the OpenWeatherMap forecast location.
 
 The driver exposes a default set of attributes for weather capabilities:
 
