@@ -1,4 +1,4 @@
-# Welcome to the OpenWeatherMap-NWS-Alerts-Weather-Driver wiki!
+# Welcome to the OpenWeatherMap-Alerts-Weather-Driver wiki!
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/openweathermap-nws-alerts-weather-driver/38249)
 
