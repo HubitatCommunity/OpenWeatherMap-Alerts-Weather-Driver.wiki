@@ -95,7 +95,7 @@ Dashboard tiles are limited to a maximum of 1,024 characters. If an attribute's 
 ----> Will show 'myTile' with all icons removed but with html formatting, if possible. If not:
 ------> Will show 'myTile' with no icons and no html formatting, if possible. If not:
 ---------> Will show 'myTile' with no icons, no html formatting and text truncated to 1,024 characters.
-All required icons are contained in (https://raw.githubusercontent.com/HubitatCommunity/WeatherIcons/master/), I have created a TinyURL that reduces the number characters in the path to about 40% of the direct path. This is important as the 'myTile' has seven icons and the full path to those adds to the character limit of a dashboard tile. The TinyURL is: https://tinyurl.com/y6xrbhpf/
+All required icons are contained in (https://raw.githubusercontent.com/HubitatCommunity/WeatherIcons/master/), I have created a TinyURL that reduces the number characters in the path to about 40% of the direct path. This is important as the 'myTile' has seven icons and the full path to those adds to the character limit of a dashboard tile. The TinyURL is: https://tinyurl.com/icnqz/
 
 **# Lux**
 
