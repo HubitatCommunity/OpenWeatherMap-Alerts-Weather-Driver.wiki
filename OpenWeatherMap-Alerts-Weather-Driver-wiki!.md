@@ -108,6 +108,7 @@ between Twilight ends and Twilight begins: 5 There is an option for 'lux smoothi
 
 **# Installation:**
 * See [this](https://community.hubitat.com/t/openweathermap-alerts-weather-driver/38249/908) post.
+
 **# Attributions:**
 
 Many people contributed to the creation of this driver. Significant contributors include:
