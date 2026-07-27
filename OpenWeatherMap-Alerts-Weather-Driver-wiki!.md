@@ -1,5 +1,7 @@
 # Welcome to the OpenWeatherMap-Alerts-Weather-Driver wiki!
 
+_**# This driver is deprecated and is no longer supported!**_
+
 [Hubitat Community Discussion](https://community.hubitat.com/t/openweathermap-nws-alerts-weather-driver/38249)
 
 This driver is a morph of the [DarkSky.net Weather Driver](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver) to use [OpenWeatherMap.org](https://OpenWeatherMap.org).  This driver is intended to pull weather data from [OpenWeatherMap.org](https://OpenWeatherMap.org). You will need your [OpenWeatherMap.org](https://OpenWeatherMap.org) API key to use the data from that site.
